@@ -81,7 +81,7 @@ I enjoy taking an idea from **zero → a working product** with clean architectu
 
 <br><br>
 
-<a href="https://github.com/ahmedaborashed/IPS-by-ML">
+<a href="https://github.com/ahmedaborashed/IPS-by-ML-demo">
 <img src="photos/ips.png" width="92%" alt="IPS-by-ML preview"/>
 </a>
 
@@ -91,7 +91,7 @@ I enjoy taking an idea from **zero → a working product** with clean architectu
 
 <br><br>
 
-<a href="https://github.com/ahmedaborashed/IPS-by-ML">
+<a href="https://github.com/ahmedaborashed/IPS-by-ML-demo">
 <img src="https://img.shields.io/badge/View%20Repository-00F5FF?style=for-the-badge&logo=github&logoColor=black"/>
 </a>
 
@@ -104,7 +104,7 @@ I enjoy taking an idea from **zero → a working product** with clean architectu
 
 <br><br>
 
-<a href="https://github.com/ahmedaborashed/Nursing-Room-Project">
+<a href="https://github.com/ahmedaborashed/Nursing-Room-Project-demo">
 <img src="photos/nursing.png" width="92%" alt="Nursing Room Project preview"/>
 </a>
 
@@ -114,7 +114,7 @@ I enjoy taking an idea from **zero → a working product** with clean architectu
 
 <br><br>
 
-<a href="https://github.com/ahmedaborashed/Nursing-Room-Project">
+<a href="https://github.com/ahmedaborashed/Nursing-Room-Project-demo">
 <img src="https://img.shields.io/badge/View%20Repository-00F5FF?style=for-the-badge&logo=github&logoColor=black"/>
 </a>
 
@@ -129,7 +129,7 @@ I enjoy taking an idea from **zero → a working product** with clean architectu
 
 <br><br>
 
-<a href="https://github.com/ahmedaborashed/Taekwondo-Academy-System">
+<a href="https://github.com/ahmedaborashed/Taekwondo-Academy-System-demo">
 <img src="photos/taekwondo.png" width="92%" alt="Taekwondo Academy System preview"/>
 </a>
 
@@ -139,7 +139,7 @@ I enjoy taking an idea from **zero → a working product** with clean architectu
 
 <br><br>
 
-<a href="https://github.com/ahmedaborashed/Taekwondo-Academy-System">
+<a href="https://github.com/ahmedaborashed/Taekwondo-Academy-System-demo">
 <img src="https://img.shields.io/badge/View%20Repository-00F5FF?style=for-the-badge&logo=github&logoColor=black"/>
 </a>
 
@@ -177,7 +177,7 @@ I enjoy taking an idea from **zero → a working product** with clean architectu
 
 <br><br>
 
-<a href="https://github.com/ahmedaborashed/chatbot">
+<a href="https://github.com/ahmedaborashed/chatbot-demo">
 <img src="photos/chatbot.png" width="92%" alt="Chatbot preview"/>
 </a>
 
@@ -187,7 +187,7 @@ I enjoy taking an idea from **zero → a working product** with clean architectu
 
 <br><br>
 
-<a href="https://github.com/ahmedaborashed/chatbot">
+<a href="https://github.com/ahmedaborashed/chatbot-demo">
 <img src="https://img.shields.io/badge/View%20Repository-00F5FF?style=for-the-badge&logo=github&logoColor=black"/>
 </a>
 
@@ -200,9 +200,7 @@ I enjoy taking an idea from **zero → a working product** with clean architectu
 
 <br><br>
 
-<a href="https://github.com/ahmedaborashed/Mostakbal-Watan-Courses">
 <img src="photos/mostakbal.png" width="92%" alt="Mostakbal Watan Courses preview"/>
-</a>
 
 <br><br>
 
@@ -210,9 +208,7 @@ I enjoy taking an idea from **zero → a working product** with clean architectu
 
 <br><br>
 
-<a href="https://github.com/ahmedaborashed/Mostakbal-Watan-Courses">
-<img src="https://img.shields.io/badge/View%20Repository-00F5FF?style=for-the-badge&logo=github&logoColor=black"/>
-</a>
+<sub>Source available on request</sub>
 
 </td>
 </tr>
@@ -290,12 +286,12 @@ flowchart TD
 
 | Project | Type | Link |
 |---|---|---|
-| 🛡️ IPS-by-ML | Security / ML | [Open](https://github.com/ahmedaborashed/IPS-by-ML) |
-| 🏥 Nursing-Room-Project | Management | [Open](https://github.com/ahmedaborashed/Nursing-Room-Project) |
-| 🥋 Taekwondo-Academy-System | Management | [Open](https://github.com/ahmedaborashed/Taekwondo-Academy-System) |
+| 🛡️ IPS-by-ML | Security / ML | [Open](https://github.com/ahmedaborashed/IPS-by-ML-demo) |
+| 🏥 Nursing-Room-Project | Management | [Open](https://github.com/ahmedaborashed/Nursing-Room-Project-demo) |
+| 🥋 Taekwondo-Academy-System | Management | [Open](https://github.com/ahmedaborashed/Taekwondo-Academy-System-demo) |
 | 💍 invitation-wedding | Web | [Open](https://github.com/ahmedaborashed/invitation-wedding) |
-| 🤖 chatbot | AI | [Open](https://github.com/ahmedaborashed/chatbot) |
-| 🎓 Mostakbal-Watan-Courses | Education | [Open](https://github.com/ahmedaborashed/Mostakbal-Watan-Courses) |
+| 🤖 chatbot | AI | [Open](https://github.com/ahmedaborashed/chatbot-demo) |
+| 🎓 Mostakbal-Watan-Courses | Education | On request |
 
 <br>
 
