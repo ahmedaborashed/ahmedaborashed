@@ -201,7 +201,7 @@ I enjoy taking an idea from **zero → a working product** with clean architectu
 <br><br>
 
 <a href="https://ahmedaborashed.github.io/Mostakbal-Watan-Courses-demo/">
-<img src="mostakbal-laptop.png" width="92%" alt="Mostakbal Watan Courses preview"/>
+<img src="photos/mostakbal-laptop.png" width="92%" alt="Mostakbal Watan Courses preview"/>
 </a>
 
 <br><br>
