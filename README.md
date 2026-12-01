@@ -212,6 +212,31 @@ I enjoy taking an idea from **zero → a working product** with clean architectu
 
 </td>
 </tr>
+<tr>
+<td colspan="2" align="center" valign="top">
+
+<h3>🛡️ AEGISPENTEST</h3>
+
+<img src="https://img.shields.io/badge/Graduation%20Project-00F5FF?style=flat-square&logoColor=black"/> <img src="https://img.shields.io/badge/Web%20Security-0F2027?style=flat-square&logoColor=white"/>
+
+<br><br>
+
+<a href="https://github.com/ahmedaborashed/AEGISPENTEST-demo">
+<img src="photos/aegispentest.png" width="60%" alt="AEGISPENTEST preview"/>
+</a>
+
+<br><br>
+
+<sub>A web security assessment workspace built with a team of four. A trained model classifies HTTP requests by attack type, with passive scans, source review and reports. Live demo with sample data.</sub>
+
+<br><br>
+
+<a href="https://ahmedaborashed.github.io/AEGISPENTEST-demo/">
+<img src="https://img.shields.io/badge/Open%20Live%20Demo-00F5FF?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
+
+</td>
+</tr>
 </table>
 
 </div>
@@ -286,6 +311,7 @@ flowchart TD
 
 | Project | Type | Link |
 |---|---|---|
+| 🛡️ AEGISPENTEST | Security / ML (graduation project) | [Open](https://github.com/ahmedaborashed/AEGISPENTEST-demo) |
 | 🛡️ IPS-by-ML | Security / ML | [Open](https://github.com/ahmedaborashed/IPS-by-ML-demo) |
 | 🏥 Nursing-Room-Project | Management | [Open](https://github.com/ahmedaborashed/Nursing-Room-Project-demo) |
 | 🥋 Taekwondo-Academy-System | Management | [Open](https://github.com/ahmedaborashed/Taekwondo-Academy-System-demo) |
