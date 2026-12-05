@@ -73,7 +73,7 @@ I enjoy taking an idea from **zero → a working product** with clean architectu
 
 <table width="100%">
 <tr>
-<td colspan="2" align="center" valign="top">
+<td width="50%" align="center" valign="top">
 
 <h3>🛡️ AEGISPENTEST</h3>
 
@@ -96,8 +96,6 @@ I enjoy taking an idea from **zero → a working product** with clean architectu
 </a>
 
 </td>
-</tr>
-<tr>
 <td width="50%" align="center" valign="top">
 
 <h3>🛡️ IPS-by-ML</h3>
@@ -121,6 +119,8 @@ I enjoy taking an idea from **zero → a working product** with clean architectu
 </a>
 
 </td>
+</tr>
+<tr>
 <td width="50%" align="center" valign="top">
 
 <h3>🛡️ UEBA-SIEM</h3>
@@ -144,8 +144,6 @@ I enjoy taking an idea from **zero → a working product** with clean architectu
 </a>
 
 </td>
-</tr>
-<tr>
 <td width="50%" align="center" valign="top">
 
 <h3>🏥 Nursing Room Project</h3>
@@ -169,6 +167,8 @@ I enjoy taking an idea from **zero → a working product** with clean architectu
 </a>
 
 </td>
+</tr>
+<tr>
 <td width="50%" align="center" valign="top">
 
 <h3>🥋 Taekwondo Academy System</h3>
@@ -192,8 +192,6 @@ I enjoy taking an idea from **zero → a working product** with clean architectu
 </a>
 
 </td>
-</tr>
-<tr>
 <td width="50%" align="center" valign="top">
 
 <h3>💍 Invitation Wedding</h3>
@@ -217,6 +215,8 @@ I enjoy taking an idea from **zero → a working product** with clean architectu
 </a>
 
 </td>
+</tr>
+<tr>
 <td width="50%" align="center" valign="top">
 
 <h3>🤖 Chatbot</h3>
@@ -240,9 +240,7 @@ I enjoy taking an idea from **zero → a working product** with clean architectu
 </a>
 
 </td>
-</tr>
-<tr>
-<td colspan="2" align="center" valign="top">
+<td width="50%" align="center" valign="top">
 
 <h3>🎓 Mostakbal Watan Courses</h3>
 
@@ -266,6 +264,7 @@ I enjoy taking an idea from **zero → a working product** with clean architectu
 
 </td>
 </tr>
+</table>
 
 </div>
 
