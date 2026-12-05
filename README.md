@@ -241,6 +241,31 @@ I enjoy taking an idea from **zero → a working product** with clean architectu
 
 </td>
 </tr>
+<tr>
+<td colspan="2" align="center" valign="top">
+
+<h3>🛡️ UEBA-SIEM</h3>
+
+<img src="https://img.shields.io/badge/Security%20Analytics-00F5FF?style=flat-square&logoColor=black"/> <img src="https://img.shields.io/badge/AI%20Model-0F2027?style=flat-square&logoColor=white"/> <img src="https://img.shields.io/badge/SQLite-0F2027?style=flat-square&logoColor=white"/>
+
+<br><br>
+
+<a href="https://ahmedaborashed.github.io/UEBA-SIEM-demo/">
+<img src="photos/ueba-siem.png" width="72%" alt="UEBA-SIEM console preview"/>
+</a>
+
+<br><br>
+
+<sub>Insider threat detection: logon, USB and web logs in, correlated and scored incidents out. An Isolation Forest scores every user, incidents live in SQLite with an audit trail, and the console ships a 20-check security self-test. 70 of 70 labelled insiders detected on CERT r4.2.</sub>
+
+<br><br>
+
+<a href="https://ahmedaborashed.github.io/UEBA-SIEM-demo/">
+<img src="https://img.shields.io/badge/Open%20Demo-00F5FF?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
+
+</td>
+</tr>
 </table>
 
 </div>
@@ -316,6 +341,7 @@ flowchart TD
 | Project | Type | Link |
 |---|---|---|
 | 🛡️ AEGISPENTEST | Security / ML (graduation project) | [Open Demo](https://ahmedaborashed.github.io/AEGISPENTEST-demo/) |
+| 🛡️ UEBA-SIEM | Security analytics + AI model | [Open Demo](https://ahmedaborashed.github.io/UEBA-SIEM-demo/) |
 | 🛡️ IPS-by-ML | Security / ML | [Open Demo](https://ahmedaborashed.github.io/IPS-by-ML-demo/) |
 | 🏥 Nursing-Room-Project | Management | [Open Demo](https://ahmedaborashed.github.io/Nursing-Room-Project-demo/) |
 | 🥋 Taekwondo-Academy-System | Management | [Open Demo](https://ahmedaborashed.github.io/Taekwondo-Academy-System-demo/) |
