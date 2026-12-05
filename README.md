@@ -73,150 +73,6 @@ I enjoy taking an idea from **zero → a working product** with clean architectu
 
 <table width="100%">
 <tr>
-<td width="50%" align="center" valign="top">
-
-<h3>🛡️ IPS-by-ML</h3>
-
-<img src="https://img.shields.io/badge/Machine%20Learning-00F5FF?style=flat-square&logoColor=black"/> <img src="https://img.shields.io/badge/Cybersecurity-0F2027?style=flat-square&logoColor=white"/>
-
-<br><br>
-
-<a href="https://ahmedaborashed.github.io/IPS-by-ML-demo/">
-<img src="photos/ips.png" width="92%" alt="IPS-by-ML preview"/>
-</a>
-
-<br><br>
-
-<sub>An Intrusion Prevention System powered by Machine Learning to detect and block malicious traffic in real time.</sub>
-
-<br><br>
-
-<a href="https://ahmedaborashed.github.io/IPS-by-ML-demo/">
-<img src="https://img.shields.io/badge/Open%20Demo-00F5FF?style=for-the-badge&logo=github&logoColor=black"/>
-</a>
-
-</td>
-<td width="50%" align="center" valign="top">
-
-<h3>🏥 Nursing Room Project</h3>
-
-<img src="https://img.shields.io/badge/Healthcare-00F5FF?style=flat-square&logoColor=black"/> <img src="https://img.shields.io/badge/Management%20System-0F2027?style=flat-square&logoColor=white"/>
-
-<br><br>
-
-<a href="https://ahmedaborashed.github.io/Nursing-Room-Project-demo/">
-<img src="photos/nursing.png" width="92%" alt="Nursing Room Project preview"/>
-</a>
-
-<br><br>
-
-<sub>A management system for nursing rooms — tracking staff, patients and daily operations in one place.</sub>
-
-<br><br>
-
-<a href="https://ahmedaborashed.github.io/Nursing-Room-Project-demo/">
-<img src="https://img.shields.io/badge/Open%20Demo-00F5FF?style=for-the-badge&logo=github&logoColor=black"/>
-</a>
-
-</td>
-</tr>
-<tr>
-<td width="50%" align="center" valign="top">
-
-<h3>🥋 Taekwondo Academy System</h3>
-
-<img src="https://img.shields.io/badge/Sports-00F5FF?style=flat-square&logoColor=black"/> <img src="https://img.shields.io/badge/Management%20System-0F2027?style=flat-square&logoColor=white"/>
-
-<br><br>
-
-<a href="https://ahmedaborashed.github.io/Taekwondo-Academy-System-demo/">
-<img src="photos/taekwondo.png" width="92%" alt="Taekwondo Academy System preview"/>
-</a>
-
-<br><br>
-
-<sub>A full academy management platform for coaches, athletes, belts, and class scheduling.</sub>
-
-<br><br>
-
-<a href="https://ahmedaborashed.github.io/Taekwondo-Academy-System-demo/">
-<img src="https://img.shields.io/badge/Open%20Demo-00F5FF?style=for-the-badge&logo=github&logoColor=black"/>
-</a>
-
-</td>
-<td width="50%" align="center" valign="top">
-
-<h3>💍 Invitation Wedding</h3>
-
-<img src="https://img.shields.io/badge/Web%20App-00F5FF?style=flat-square&logoColor=black"/> <img src="https://img.shields.io/badge/UI%2FUX-0F2027?style=flat-square&logoColor=white"/>
-
-<br><br>
-
-<a href="https://ahmedaborashed.github.io/invitation-wedding/">
-<img src="photos/wedding.png" width="92%" alt="Invitation Wedding preview"/>
-</a>
-
-<br><br>
-
-<sub>A modern, elegant digital wedding invitation with a smooth, responsive experience.</sub>
-
-<br><br>
-
-<a href="https://ahmedaborashed.github.io/invitation-wedding/">
-<img src="https://img.shields.io/badge/Open%20Demo-00F5FF?style=for-the-badge&logo=github&logoColor=black"/>
-</a>
-
-</td>
-</tr>
-<tr>
-<td width="50%" align="center" valign="top">
-
-<h3>🤖 Chatbot</h3>
-
-<img src="https://img.shields.io/badge/AI-00F5FF?style=flat-square&logoColor=black"/> <img src="https://img.shields.io/badge/NLP-0F2027?style=flat-square&logoColor=white"/>
-
-<br><br>
-
-<a href="https://ahmedaborashed.github.io/chatbot-demo/">
-<img src="photos/chatbot.png" width="92%" alt="Chatbot preview"/>
-</a>
-
-<br><br>
-
-<sub>A conversational AI assistant built to handle natural, real-time interactions.</sub>
-
-<br><br>
-
-<a href="https://ahmedaborashed.github.io/chatbot-demo/">
-<img src="https://img.shields.io/badge/Open%20Demo-00F5FF?style=for-the-badge&logo=github&logoColor=black"/>
-</a>
-
-</td>
-<td width="50%" align="center" valign="top">
-
-<h3>🎓 Mostakbal Watan Courses</h3>
-
-<img src="https://img.shields.io/badge/Education-00F5FF?style=flat-square&logoColor=black"/> <img src="https://img.shields.io/badge/E--Learning-0F2027?style=flat-square&logoColor=white"/>
-
-<br><br>
-
-<a href="https://ahmedaborashed.github.io/Mostakbal-Watan-Courses-demo/">
-<img src="photos/mostakbal-laptop.png" width="92%" alt="Mostakbal Watan Courses preview"/>
-</a>
-
-<br><br>
-
-<sub>An online courses platform built for Mostakbal Watan Party's training and education programs.</sub>
-
-<br><br>
-
-<a href="https://ahmedaborashed.github.io/Mostakbal-Watan-Courses-demo/">
-<img src="https://img.shields.io/badge/Open%20Demo-00F5FF?style=for-the-badge&logo=github&logoColor=black"/>
-</a>
-
-</td>
-</tr>
-<tr>
 <td colspan="2" align="center" valign="top">
 
 <h3>🛡️ AEGISPENTEST</h3>
@@ -242,7 +98,30 @@ I enjoy taking an idea from **zero → a working product** with clean architectu
 </td>
 </tr>
 <tr>
-<td colspan="2" align="center" valign="top">
+<td width="50%" align="center" valign="top">
+
+<h3>🛡️ IPS-by-ML</h3>
+
+<img src="https://img.shields.io/badge/Machine%20Learning-00F5FF?style=flat-square&logoColor=black"/> <img src="https://img.shields.io/badge/Cybersecurity-0F2027?style=flat-square&logoColor=white"/>
+
+<br><br>
+
+<a href="https://ahmedaborashed.github.io/IPS-by-ML-demo/">
+<img src="photos/ips.png" width="92%" alt="IPS-by-ML preview"/>
+</a>
+
+<br><br>
+
+<sub>An Intrusion Prevention System powered by Machine Learning to detect and block malicious traffic in real time.</sub>
+
+<br><br>
+
+<a href="https://ahmedaborashed.github.io/IPS-by-ML-demo/">
+<img src="https://img.shields.io/badge/Open%20Demo-00F5FF?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
+
+</td>
+<td width="50%" align="center" valign="top">
 
 <h3>🛡️ UEBA-SIEM</h3>
 
@@ -266,7 +145,127 @@ I enjoy taking an idea from **zero → a working product** with clean architectu
 
 </td>
 </tr>
-</table>
+<tr>
+<td width="50%" align="center" valign="top">
+
+<h3>🏥 Nursing Room Project</h3>
+
+<img src="https://img.shields.io/badge/Healthcare-00F5FF?style=flat-square&logoColor=black"/> <img src="https://img.shields.io/badge/Management%20System-0F2027?style=flat-square&logoColor=white"/>
+
+<br><br>
+
+<a href="https://ahmedaborashed.github.io/Nursing-Room-Project-demo/">
+<img src="photos/nursing.png" width="92%" alt="Nursing Room Project preview"/>
+</a>
+
+<br><br>
+
+<sub>A management system for nursing rooms — tracking staff, patients and daily operations in one place.</sub>
+
+<br><br>
+
+<a href="https://ahmedaborashed.github.io/Nursing-Room-Project-demo/">
+<img src="https://img.shields.io/badge/Open%20Demo-00F5FF?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
+
+</td>
+<td width="50%" align="center" valign="top">
+
+<h3>🥋 Taekwondo Academy System</h3>
+
+<img src="https://img.shields.io/badge/Sports-00F5FF?style=flat-square&logoColor=black"/> <img src="https://img.shields.io/badge/Management%20System-0F2027?style=flat-square&logoColor=white"/>
+
+<br><br>
+
+<a href="https://ahmedaborashed.github.io/Taekwondo-Academy-System-demo/">
+<img src="photos/taekwondo.png" width="92%" alt="Taekwondo Academy System preview"/>
+</a>
+
+<br><br>
+
+<sub>A full academy management platform for coaches, athletes, belts, and class scheduling.</sub>
+
+<br><br>
+
+<a href="https://ahmedaborashed.github.io/Taekwondo-Academy-System-demo/">
+<img src="https://img.shields.io/badge/Open%20Demo-00F5FF?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+
+<h3>💍 Invitation Wedding</h3>
+
+<img src="https://img.shields.io/badge/Web%20App-00F5FF?style=flat-square&logoColor=black"/> <img src="https://img.shields.io/badge/UI%2FUX-0F2027?style=flat-square&logoColor=white"/>
+
+<br><br>
+
+<a href="https://ahmedaborashed.github.io/invitation-wedding/">
+<img src="photos/wedding.png" width="92%" alt="Invitation Wedding preview"/>
+</a>
+
+<br><br>
+
+<sub>A modern, elegant digital wedding invitation with a smooth, responsive experience.</sub>
+
+<br><br>
+
+<a href="https://ahmedaborashed.github.io/invitation-wedding/">
+<img src="https://img.shields.io/badge/Open%20Demo-00F5FF?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
+
+</td>
+<td width="50%" align="center" valign="top">
+
+<h3>🤖 Chatbot</h3>
+
+<img src="https://img.shields.io/badge/AI-00F5FF?style=flat-square&logoColor=black"/> <img src="https://img.shields.io/badge/NLP-0F2027?style=flat-square&logoColor=white"/>
+
+<br><br>
+
+<a href="https://ahmedaborashed.github.io/chatbot-demo/">
+<img src="photos/chatbot.png" width="92%" alt="Chatbot preview"/>
+</a>
+
+<br><br>
+
+<sub>A conversational AI assistant built to handle natural, real-time interactions.</sub>
+
+<br><br>
+
+<a href="https://ahmedaborashed.github.io/chatbot-demo/">
+<img src="https://img.shields.io/badge/Open%20Demo-00F5FF?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
+
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center" valign="top">
+
+<h3>🎓 Mostakbal Watan Courses</h3>
+
+<img src="https://img.shields.io/badge/Education-00F5FF?style=flat-square&logoColor=black"/> <img src="https://img.shields.io/badge/E--Learning-0F2027?style=flat-square&logoColor=white"/>
+
+<br><br>
+
+<a href="https://ahmedaborashed.github.io/Mostakbal-Watan-Courses-demo/">
+<img src="photos/mostakbal-laptop.png" width="92%" alt="Mostakbal Watan Courses preview"/>
+</a>
+
+<br><br>
+
+<sub>An online courses platform built for Mostakbal Watan Party's training and education programs.</sub>
+
+<br><br>
+
+<a href="https://ahmedaborashed.github.io/Mostakbal-Watan-Courses-demo/">
+<img src="https://img.shields.io/badge/Open%20Demo-00F5FF?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
+
+</td>
+</tr>
 
 </div>
 
