@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:00F5FF,100:2C5364&height=200&section=header&text=AHMED%20ABO%20RASHED&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Full-Stack%20Developer%20%C2%B7%20Cybersecurity%20%C2%B7%20Data%20Analytics&descAlignY=58&descSize=18&animation=fadeIn"/>
 
-<img src="photos/profile.jpg" width="150" height="150" alt="Ahmed Abo Rashed"/>
+<img src="photos/profile.webp" width="150" height="225" alt="Ahmed Abo Rashed"/>
 
 <br><br>
 
@@ -66,7 +66,7 @@ I enjoy taking an idea from **zero → a working product** with clean architectu
 
 <!--
   📁 All screenshots live in the /photos folder of this repo:
-  photos/ips.png · photos/nursing.png · photos/taekwondo.png · photos/wedding.png · photos/chatbot.png · photos/mostakbal.png
+  photos/ips.webp · photos/nursing.webp · photos/taekwondo.webp · photos/wedding.webp · photos/chatbot.webp · photos/mostakbal.webp
 -->
 
 <div align="center">
@@ -82,7 +82,7 @@ I enjoy taking an idea from **zero → a working product** with clean architectu
 <br><br>
 
 <a href="https://ahmedaborashed.github.io/AEGISPENTEST-demo/">
-<img src="photos/aegispentest.png" width="60%" alt="AEGISPENTEST preview"/>
+<img src="photos/aegispentest.webp" width="60%" alt="AEGISPENTEST preview"/>
 </a>
 
 <br><br>
@@ -105,7 +105,7 @@ I enjoy taking an idea from **zero → a working product** with clean architectu
 <br><br>
 
 <a href="https://ahmedaborashed.github.io/IPS-by-ML-demo/">
-<img src="photos/ips.png" width="92%" alt="IPS-by-ML preview"/>
+<img src="photos/ips.webp" width="92%" alt="IPS-by-ML preview"/>
 </a>
 
 <br><br>
@@ -130,7 +130,7 @@ I enjoy taking an idea from **zero → a working product** with clean architectu
 <br><br>
 
 <a href="https://ahmedaborashed.github.io/UEBA-SIEM-demo/">
-<img src="photos/ueba-siem.png" width="72%" alt="UEBA-SIEM console preview"/>
+<img src="photos/ueba-siem.webp" width="72%" alt="UEBA-SIEM console preview"/>
 </a>
 
 <br><br>
@@ -153,7 +153,7 @@ I enjoy taking an idea from **zero → a working product** with clean architectu
 <br><br>
 
 <a href="https://ahmedaborashed.github.io/Nursing-Room-Project-demo/">
-<img src="photos/nursing.png" width="92%" alt="Nursing Room Project preview"/>
+<img src="photos/nursing.webp" width="92%" alt="Nursing Room Project preview"/>
 </a>
 
 <br><br>
@@ -178,7 +178,7 @@ I enjoy taking an idea from **zero → a working product** with clean architectu
 <br><br>
 
 <a href="https://ahmedaborashed.github.io/Taekwondo-Academy-System-demo/">
-<img src="photos/taekwondo.png" width="92%" alt="Taekwondo Academy System preview"/>
+<img src="photos/taekwondo.webp" width="92%" alt="Taekwondo Academy System preview"/>
 </a>
 
 <br><br>
@@ -201,7 +201,7 @@ I enjoy taking an idea from **zero → a working product** with clean architectu
 <br><br>
 
 <a href="https://ahmedaborashed.github.io/invitation-wedding/">
-<img src="photos/wedding.png" width="92%" alt="Invitation Wedding preview"/>
+<img src="photos/wedding.webp" width="92%" alt="Invitation Wedding preview"/>
 </a>
 
 <br><br>
@@ -226,7 +226,7 @@ I enjoy taking an idea from **zero → a working product** with clean architectu
 <br><br>
 
 <a href="https://ahmedaborashed.github.io/chatbot-demo/">
-<img src="photos/chatbot.png" width="92%" alt="Chatbot preview"/>
+<img src="photos/chatbot.webp" width="92%" alt="Chatbot preview"/>
 </a>
 
 <br><br>
@@ -249,7 +249,7 @@ I enjoy taking an idea from **zero → a working product** with clean architectu
 <br><br>
 
 <a href="https://ahmedaborashed.github.io/Mostakbal-Watan-Courses-demo/">
-<img src="photos/mostakbal-laptop.png" width="92%" alt="Mostakbal Watan Courses preview"/>
+<img src="photos/mostakbal-laptop.webp" width="92%" alt="Mostakbal Watan Courses preview"/>
 </a>
 
 <br><br>
