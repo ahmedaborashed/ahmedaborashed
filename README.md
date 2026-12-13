@@ -98,31 +98,6 @@ I enjoy taking an idea from **zero → a working product** with clean architectu
 </td>
 <td width="50%" align="center" valign="top">
 
-<h3>🛡️ IPS-by-ML</h3>
-
-<img src="https://img.shields.io/badge/Machine%20Learning-00F5FF?style=flat-square&logoColor=black"/> <img src="https://img.shields.io/badge/Cybersecurity-0F2027?style=flat-square&logoColor=white"/>
-
-<br><br>
-
-<a href="https://ahmedaborashed.github.io/IPS-by-ML-demo/">
-<img src="photos/ips.webp" width="92%" alt="IPS-by-ML preview"/>
-</a>
-
-<br><br>
-
-<sub>An Intrusion Prevention System powered by Machine Learning to detect and block malicious traffic in real time.</sub>
-
-<br><br>
-
-<a href="https://ahmedaborashed.github.io/IPS-by-ML-demo/">
-<img src="https://img.shields.io/badge/Open%20Demo-00F5FF?style=for-the-badge&logo=github&logoColor=black"/>
-</a>
-
-</td>
-</tr>
-<tr>
-<td width="50%" align="center" valign="top">
-
 <h3>🛡️ UEBA-SIEM</h3>
 
 <img src="https://img.shields.io/badge/Security%20Analytics-00F5FF?style=flat-square&logoColor=black"/> <img src="https://img.shields.io/badge/AI%20Model-0F2027?style=flat-square&logoColor=white"/> <img src="https://img.shields.io/badge/SQLite-0F2027?style=flat-square&logoColor=white"/>
@@ -140,6 +115,31 @@ I enjoy taking an idea from **zero → a working product** with clean architectu
 <br><br>
 
 <a href="https://ahmedaborashed.github.io/UEBA-SIEM-demo/">
+<img src="https://img.shields.io/badge/Open%20Demo-00F5FF?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+
+<h3>🛡️ IPS-by-ML</h3>
+
+<img src="https://img.shields.io/badge/Machine%20Learning-00F5FF?style=flat-square&logoColor=black"/> <img src="https://img.shields.io/badge/Cybersecurity-0F2027?style=flat-square&logoColor=white"/>
+
+<br><br>
+
+<a href="https://ahmedaborashed.github.io/IPS-by-ML-demo/">
+<img src="photos/ips.webp" width="92%" alt="IPS-by-ML preview"/>
+</a>
+
+<br><br>
+
+<sub>An Intrusion Prevention System powered by Machine Learning to detect and block malicious traffic in real time.</sub>
+
+<br><br>
+
+<a href="https://ahmedaborashed.github.io/IPS-by-ML-demo/">
 <img src="https://img.shields.io/badge/Open%20Demo-00F5FF?style=for-the-badge&logo=github&logoColor=black"/>
 </a>
 
@@ -381,3 +381,4 @@ flowchart TD
 <img src="https://capsule-render.vercel.app/api?type=waving&height=140&section=footer&color=00F5FF"/>
 
 </div>
+
