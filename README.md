@@ -98,6 +98,34 @@ I enjoy taking an idea from **zero → a working product** with clean architectu
 </td>
 <td width="50%" align="center" valign="top">
 
+<h3>🛒 TAZEG</h3>
+
+<img src="https://img.shields.io/badge/Product-00F5FF?style=flat-square&logoColor=black"/> <img src="https://img.shields.io/badge/React%20%2B%20Node%20%2B%20Postgres-0F2027?style=flat-square&logoColor=white"/> <img src="https://img.shields.io/badge/Android-0F2027?style=flat-square&logoColor=white"/>
+
+<br><br>
+
+<a href="https://ahmedaborashed.github.io/Tazeg-demo/">
+<img src="photos/tazeg.webp" width="72%" alt="Tazeg customer app and store panel preview"/>
+</a>
+
+<br><br>
+
+<sub>A supermarket ordering product I designed and built end to end: the customer app for Android and the web, plus the full store panel behind it. Orders, catalog, coupons, A4 and receipt PDF invoices, sales reports and backups, all in Arabic RTL. React, Node/Express, PostgreSQL, Android via Capacitor. Design demo only.</sub>
+
+<br><br>
+
+<a href="https://ahmedaborashed.github.io/Tazeg-demo/">
+<img src="https://img.shields.io/badge/Open%20Demo-00F5FF?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
+<a href="https://tazeg.vercel.app/app/">
+<img src="https://img.shields.io/badge/Live%20App-0F2027?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+
 <h3>🛡️ UEBA-SIEM</h3>
 
 <img src="https://img.shields.io/badge/Security%20Analytics-00F5FF?style=flat-square&logoColor=black"/> <img src="https://img.shields.io/badge/AI%20Model-0F2027?style=flat-square&logoColor=white"/> <img src="https://img.shields.io/badge/SQLite-0F2027?style=flat-square&logoColor=white"/>
@@ -339,6 +367,7 @@ flowchart TD
 | Project | Type | Link |
 |---|---|---|
 | 🛡️ AEGISPENTEST | Security / ML (graduation project) | [Open Demo](https://ahmedaborashed.github.io/AEGISPENTEST-demo/) |
+| 🛒 TAZEG | Product / retail (React + Node/Express + Postgres + Android) | [Open Demo](https://ahmedaborashed.github.io/Tazeg-demo/) |
 | 🛡️ UEBA-SIEM | Security analytics + AI model | [Open Demo](https://ahmedaborashed.github.io/UEBA-SIEM-demo/) |
 | 🛡️ IPS-by-ML | Security / ML | [Open Demo](https://ahmedaborashed.github.io/IPS-by-ML-demo/) |
 | 🏥 Nursing-Room-Project | Management | [Open Demo](https://ahmedaborashed.github.io/Nursing-Room-Project-demo/) |
