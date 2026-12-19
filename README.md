@@ -44,7 +44,7 @@ Frontend   →   Backend   →   Database   →   Security   →   Deployment
 
 </div>
 
-I enjoy taking an idea from **zero → a working product** with clean architecture, useful UX, and a security-first mindset.
+I enjoy taking an idea from **zero → a working product** with clean architecture, useful UX, and a security-first mindset. That includes the phone: the Android app is the same HTML, CSS and JavaScript packaged with Capacitor and shipped as a signed APK.
 
 <div align="center">
 
@@ -308,6 +308,9 @@ I enjoy taking an idea from **zero → a working product** with clean architectu
 
 **Languages & Frameworks**
 `HTML` `CSS` `JavaScript` `TypeScript` `React` `Next.js` `Node.js` `Express` `Python` `Java` `PHP`
+
+**Mobile**
+`Android` `Capacitor` `Signed APK` — Android apps built from the same HTML, CSS and JavaScript, packaged with Capacitor and shipped as a signed APK.
 
 **Databases**
 `MySQL` `PostgreSQL` `MongoDB` `Redis`
