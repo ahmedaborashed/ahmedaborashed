@@ -126,6 +126,29 @@ I enjoy taking an idea from **zero → a working product** with clean architectu
 <tr>
 <td width="50%" align="center" valign="top">
 
+<h3>🛡️ IPS-by-ML</h3>
+
+<img src="https://img.shields.io/badge/Machine%20Learning-00F5FF?style=flat-square&logoColor=black"/> <img src="https://img.shields.io/badge/Cybersecurity-0F2027?style=flat-square&logoColor=white"/>
+
+<br><br>
+
+<a href="https://ahmedaborashed.github.io/IPS-by-ML-demo/">
+<img src="photos/ips.webp" width="92%" alt="IPS-by-ML preview"/>
+</a>
+
+<br><br>
+
+<sub>An Intrusion Prevention System powered by Machine Learning to detect and block malicious traffic in real time.</sub>
+
+<br><br>
+
+<a href="https://ahmedaborashed.github.io/IPS-by-ML-demo/">
+<img src="https://img.shields.io/badge/Open%20Demo-00F5FF?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
+
+</td>
+<td width="50%" align="center" valign="top">
+
 <h3>🛡️ UEBA-SIEM</h3>
 
 <img src="https://img.shields.io/badge/Security%20Analytics-00F5FF?style=flat-square&logoColor=black"/> <img src="https://img.shields.io/badge/AI%20Model-0F2027?style=flat-square&logoColor=white"/> <img src="https://img.shields.io/badge/SQLite-0F2027?style=flat-square&logoColor=white"/>
@@ -151,23 +174,23 @@ I enjoy taking an idea from **zero → a working product** with clean architectu
 <tr>
 <td width="50%" align="center" valign="top">
 
-<h3>🛡️ IPS-by-ML</h3>
+<h3>🎓 Mostakbal Watan Courses</h3>
 
-<img src="https://img.shields.io/badge/Machine%20Learning-00F5FF?style=flat-square&logoColor=black"/> <img src="https://img.shields.io/badge/Cybersecurity-0F2027?style=flat-square&logoColor=white"/>
+<img src="https://img.shields.io/badge/Education-00F5FF?style=flat-square&logoColor=black"/> <img src="https://img.shields.io/badge/E--Learning-0F2027?style=flat-square&logoColor=white"/>
 
 <br><br>
 
-<a href="https://ahmedaborashed.github.io/IPS-by-ML-demo/">
-<img src="photos/ips.webp" width="92%" alt="IPS-by-ML preview"/>
+<a href="https://ahmedaborashed.github.io/Mostakbal-Watan-Courses-demo/">
+<img src="photos/mostakbal-laptop.webp" width="92%" alt="Mostakbal Watan Courses preview"/>
 </a>
 
 <br><br>
 
-<sub>An Intrusion Prevention System powered by Machine Learning to detect and block malicious traffic in real time.</sub>
+<sub>An online courses platform built for Mostakbal Watan Party's training and education programs.</sub>
 
 <br><br>
 
-<a href="https://ahmedaborashed.github.io/IPS-by-ML-demo/">
+<a href="https://ahmedaborashed.github.io/Mostakbal-Watan-Courses-demo/">
 <img src="https://img.shields.io/badge/Open%20Demo-00F5FF?style=for-the-badge&logo=github&logoColor=black"/>
 </a>
 
@@ -268,29 +291,6 @@ I enjoy taking an idea from **zero → a working product** with clean architectu
 </a>
 
 </td>
-<td width="50%" align="center" valign="top">
-
-<h3>🎓 Mostakbal Watan Courses</h3>
-
-<img src="https://img.shields.io/badge/Education-00F5FF?style=flat-square&logoColor=black"/> <img src="https://img.shields.io/badge/E--Learning-0F2027?style=flat-square&logoColor=white"/>
-
-<br><br>
-
-<a href="https://ahmedaborashed.github.io/Mostakbal-Watan-Courses-demo/">
-<img src="photos/mostakbal-laptop.webp" width="92%" alt="Mostakbal Watan Courses preview"/>
-</a>
-
-<br><br>
-
-<sub>An online courses platform built for Mostakbal Watan Party's training and education programs.</sub>
-
-<br><br>
-
-<a href="https://ahmedaborashed.github.io/Mostakbal-Watan-Courses-demo/">
-<img src="https://img.shields.io/badge/Open%20Demo-00F5FF?style=for-the-badge&logo=github&logoColor=black"/>
-</a>
-
-</td>
 </tr>
 </table>
 
@@ -368,13 +368,13 @@ flowchart TD
 |---|---|---|
 | 🛡️ AEGISPENTEST | Security / ML (graduation project) | [Open Demo](https://ahmedaborashed.github.io/AEGISPENTEST-demo/) |
 | 🛒 TAZEG | Product / retail (React + Node/Express + Postgres + Android) | [Open Demo](https://ahmedaborashed.github.io/Tazeg-demo/) |
-| 🛡️ UEBA-SIEM | Security analytics + AI model | [Open Demo](https://ahmedaborashed.github.io/UEBA-SIEM-demo/) |
 | 🛡️ IPS-by-ML | Security / ML | [Open Demo](https://ahmedaborashed.github.io/IPS-by-ML-demo/) |
+| 🛡️ UEBA-SIEM | Security analytics + AI model | [Open Demo](https://ahmedaborashed.github.io/UEBA-SIEM-demo/) |
+| 🎓 Mostakbal-Watan-Courses | Education | [Open Demo](https://ahmedaborashed.github.io/Mostakbal-Watan-Courses-demo/) |
 | 🏥 Nursing-Room-Project | Management | [Open Demo](https://ahmedaborashed.github.io/Nursing-Room-Project-demo/) |
 | 🥋 Taekwondo-Academy-System | Management | [Open Demo](https://ahmedaborashed.github.io/Taekwondo-Academy-System-demo/) |
 | 💍 invitation-wedding | Web | [Open Demo](https://ahmedaborashed.github.io/invitation-wedding/) |
 | 🤖 chatbot | AI | [Open Demo](https://ahmedaborashed.github.io/chatbot-demo/) |
-| 🎓 Mostakbal-Watan-Courses | Education | [Open Demo](https://ahmedaborashed.github.io/Mostakbal-Watan-Courses-demo/) |
 
 <br>
 
