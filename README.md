@@ -34,6 +34,9 @@
 
 ## 🧠 About Me
 
+> **أنظمة جاهزة للبيع:** [AR Sysworks](https://ar-sysworks.vercel.app) — تطبيق طلبات للسوبر ماركت، سيستم إدارة سناتر، ودعوات فرح إلكترونية.
+
+
 I don't just write code — I build systems.
 
 <div align="center">
