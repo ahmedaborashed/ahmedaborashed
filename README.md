@@ -69,7 +69,7 @@ I enjoy taking an idea from **zero → a working product** with clean architectu
 
 <!--
   📁 All screenshots live in the /photos folder of this repo:
-  photos/ips.webp · photos/nursing.webp · photos/taekwondo.webp · photos/wedding.webp · photos/chatbot.webp · photos/mostakbal.webp
+  photos/ips.webp · photos/nursing.webp · photos/taekwondo.webp · photos/wedding.webp · photos/chatbot.webp · photos/mostakbal.webp · photos/devzone.webp
 -->
 
 <div align="center">
@@ -123,10 +123,36 @@ I enjoy taking an idea from **zero → a working product** with clean architectu
 <a href="https://tazeg.vercel.app/app/">
 <img src="https://img.shields.io/badge/Live%20App-0F2027?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
+<a href="https://ar-sysworks.vercel.app/">
+<img src="https://img.shields.io/badge/My%20Store-0F2027?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
 
 </td>
 </tr>
 <tr>
+<td width="50%" align="center" valign="top">
+
+<h3>📚 DevZone</h3>
+
+<img src="https://img.shields.io/badge/Education-00F5FF?style=flat-square&logoColor=black"/> <img src="https://img.shields.io/badge/React%20%2B%20Supabase-0F2027?style=flat-square&logoColor=white"/>
+
+<br><br>
+
+<a href="https://devzone-academy.vercel.app/">
+<img src="photos/devzone.webp" width="92%" alt="DevZone lessons platform preview"/>
+</a>
+
+<br><br>
+
+<sub>An online lessons platform I built and run: 8 courses and 44 recorded lessons, a short exam after every lesson with instant results saved to the student's file, live sessions for questions, and projects, points and a certificate with a verification code at the end of each course. Students sign up with a name and phone number and start right away. React, Vite and Supabase.</sub>
+
+<br><br>
+
+<a href="https://devzone-academy.vercel.app/">
+<img src="https://img.shields.io/badge/Open%20Platform-00F5FF?style=for-the-badge&logo=googlechrome&logoColor=black"/>
+</a>
+
+</td>
 <td width="50%" align="center" valign="top">
 
 <h3>🛡️ IPS-by-ML</h3>
@@ -150,6 +176,8 @@ I enjoy taking an idea from **zero → a working product** with clean architectu
 </a>
 
 </td>
+</tr>
+<tr>
 <td width="50%" align="center" valign="top">
 
 <h3>🛡️ UEBA-SIEM</h3>
@@ -173,8 +201,6 @@ I enjoy taking an idea from **zero → a working product** with clean architectu
 </a>
 
 </td>
-</tr>
-<tr>
 <td width="50%" align="center" valign="top">
 
 <h3>🎓 Mostakbal Watan Courses</h3>
@@ -198,6 +224,8 @@ I enjoy taking an idea from **zero → a working product** with clean architectu
 </a>
 
 </td>
+</tr>
+<tr>
 <td width="50%" align="center" valign="top">
 
 <h3>🏥 Nursing Room Project</h3>
@@ -221,8 +249,6 @@ I enjoy taking an idea from **zero → a working product** with clean architectu
 </a>
 
 </td>
-</tr>
-<tr>
 <td width="50%" align="center" valign="top">
 
 <h3>🥋 Taekwondo Academy System</h3>
@@ -246,6 +272,8 @@ I enjoy taking an idea from **zero → a working product** with clean architectu
 </a>
 
 </td>
+</tr>
+<tr>
 <td width="50%" align="center" valign="top">
 
 <h3>💍 Invitation Wedding</h3>
@@ -269,8 +297,6 @@ I enjoy taking an idea from **zero → a working product** with clean architectu
 </a>
 
 </td>
-</tr>
-<tr>
 <td width="50%" align="center" valign="top">
 
 <h3>🤖 Chatbot</h3>
@@ -374,6 +400,7 @@ flowchart TD
 |---|---|---|
 | 🛡️ AEGISPENTEST | Security / ML (graduation project) | [Open Demo](https://ahmedaborashed.github.io/AEGISPENTEST-demo/) |
 | 🛒 TAZEG | Product / retail (React + Node/Express + Postgres + Android) | [Open Demo](https://ahmedaborashed.github.io/Tazeg-demo/) |
+| 📚 DevZone | Education / online lessons platform (React + Supabase) | [Open Platform](https://devzone-academy.vercel.app/) |
 | 🛡️ IPS-by-ML | Security / ML | [Open Demo](https://ahmedaborashed.github.io/IPS-by-ML-demo/) |
 | 🛡️ UEBA-SIEM | Security analytics + AI model | [Open Demo](https://ahmedaborashed.github.io/UEBA-SIEM-demo/) |
 | 🎓 Mostakbal-Watan-Courses | Education | [Open Demo](https://ahmedaborashed.github.io/Mostakbal-Watan-Courses-demo/) |
