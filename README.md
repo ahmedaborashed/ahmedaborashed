@@ -69,12 +69,13 @@ I enjoy taking an idea from **zero → a working product** with clean architectu
 
 <!--
   📁 All screenshots live in the /photos folder of this repo:
-  photos/ips.webp · photos/nursing.webp · photos/taekwondo.webp · photos/wedding.webp · photos/chatbot.webp · photos/mostakbal.webp · photos/devzone.webp
+  photos/ips.webp · photos/nursing.webp · photos/taekwondo.webp · photos/wedding.webp · photos/chatbot.webp · photos/mostakbal.webp · photos/devzone.webp · photos/shola.webp
 -->
 
 <div align="center">
 
 <table width="100%">
+
 <tr>
 <td width="50%" align="center" valign="top">
 
@@ -132,6 +133,31 @@ I enjoy taking an idea from **zero → a working product** with clean architectu
 <tr>
 <td width="50%" align="center" valign="top">
 
+<h3>🔥 SHOLA</h3>
+
+<img src="https://img.shields.io/badge/Product-00F5FF?style=flat-square&logoColor=black"/> <img src="https://img.shields.io/badge/Node%20%2B%20Postgres-0F2027?style=flat-square&logoColor=white"/> <img src="https://img.shields.io/badge/Arabic%20RTL-0F2027?style=flat-square&logoColor=white"/>
+
+<br><br>
+
+<a href="https://shola-restaurant.vercel.app/">
+<img src="photos/shola.webp" width="72%" alt="Shola restaurant site preview"/>
+</a>
+
+<br><br>
+
+<sub>A charcoal-grill restaurant product I built end to end: the menu and prices come from the database, customers sign up with their phone, order online with a cart and a delivery fee, book a table, and review the restaurant or a dish they actually ordered from their own account. The kitchen side is a dashboard that runs the menu, the orders, the bookings and the reviews, all in Arabic RTL. Node, PostgreSQL and plain JavaScript. Live.</sub>
+
+<br><br>
+
+<a href="https://shola-restaurant.vercel.app/">
+<img src="https://img.shields.io/badge/Open%20Site-00F5FF?style=for-the-badge&logo=googlechrome&logoColor=black"/>
+</a>
+<a href="https://ar-sysworks.vercel.app/">
+<img src="https://img.shields.io/badge/My%20Store-0F2027?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+</td>
+<td width="50%" align="center" valign="top">
+
 <h3>📚 DevZone</h3>
 
 <img src="https://img.shields.io/badge/Education-00F5FF?style=flat-square&logoColor=black"/> <img src="https://img.shields.io/badge/React%20%2B%20Supabase-0F2027?style=flat-square&logoColor=white"/>
@@ -153,6 +179,8 @@ I enjoy taking an idea from **zero → a working product** with clean architectu
 </a>
 
 </td>
+</tr>
+<tr>
 <td width="50%" align="center" valign="top">
 
 <h3>🛡️ IPS-by-ML</h3>
@@ -176,8 +204,6 @@ I enjoy taking an idea from **zero → a working product** with clean architectu
 </a>
 
 </td>
-</tr>
-<tr>
 <td width="50%" align="center" valign="top">
 
 <h3>🛡️ UEBA-SIEM</h3>
@@ -201,6 +227,8 @@ I enjoy taking an idea from **zero → a working product** with clean architectu
 </a>
 
 </td>
+</tr>
+<tr>
 <td width="50%" align="center" valign="top">
 
 <h3>🎓 Mostakbal Watan Courses</h3>
@@ -224,8 +252,6 @@ I enjoy taking an idea from **zero → a working product** with clean architectu
 </a>
 
 </td>
-</tr>
-<tr>
 <td width="50%" align="center" valign="top">
 
 <h3>🏥 Nursing Room Project</h3>
@@ -249,6 +275,8 @@ I enjoy taking an idea from **zero → a working product** with clean architectu
 </a>
 
 </td>
+</tr>
+<tr>
 <td width="50%" align="center" valign="top">
 
 <h3>🥋 Taekwondo Academy System</h3>
@@ -272,8 +300,6 @@ I enjoy taking an idea from **zero → a working product** with clean architectu
 </a>
 
 </td>
-</tr>
-<tr>
 <td width="50%" align="center" valign="top">
 
 <h3>💍 Invitation Wedding</h3>
@@ -297,6 +323,8 @@ I enjoy taking an idea from **zero → a working product** with clean architectu
 </a>
 
 </td>
+</tr>
+<tr>
 <td width="50%" align="center" valign="top">
 
 <h3>🤖 Chatbot</h3>
@@ -320,6 +348,7 @@ I enjoy taking an idea from **zero → a working product** with clean architectu
 </a>
 
 </td>
+<td width="50%"></td>
 </tr>
 </table>
 
@@ -400,6 +429,7 @@ flowchart TD
 |---|---|---|
 | 🛡️ AEGISPENTEST | Security / ML (graduation project) | [Open Demo](https://ahmedaborashed.github.io/AEGISPENTEST-demo/) |
 | 🛒 TAZEG | Product / retail (React + Node/Express + Postgres + Android) | [Open Demo](https://ahmedaborashed.github.io/Tazeg-demo/) |
+| 🔥 SHOLA | Product / restaurant (Node + Postgres, Arabic RTL) | [Open Site](https://shola-restaurant.vercel.app/) |
 | 📚 DevZone | Education / online lessons platform (React + Supabase) | [Open Platform](https://devzone-academy.vercel.app/) |
 | 🛡️ IPS-by-ML | Security / ML | [Open Demo](https://ahmedaborashed.github.io/IPS-by-ML-demo/) |
 | 🛡️ UEBA-SIEM | Security analytics + AI model | [Open Demo](https://ahmedaborashed.github.io/UEBA-SIEM-demo/) |
@@ -443,4 +473,5 @@ flowchart TD
 <img src="https://capsule-render.vercel.app/api?type=waving&height=140&section=footer&color=00F5FF"/>
 
 </div>
+
 
